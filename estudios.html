@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤫</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* HEADER */
+header {
+    padding: 20px;
+    text-align: center;
+    background-color: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    font-weight: 700;
+}
+
+/* SEARCH */
+.search-box {
+    text-align: center;
+    margin: 20px;
+}
+
+.search-box input {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+/* GRID */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+    backdrop-filter: blur(8px);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.1);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.ai-tools {
+    margin-top: 15px;
+}
+
+.ai-tools a {
+    display: inline-block;
+    margin: 5px 5px 0 0;
+    padding: 6px 12px;
+    background-color: #3b82f6;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+.ai-tools a:hover {
+    background-color: #2563eb;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>"Yo solo se que no se nada"</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#0f172a;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:20px;
+    background-color:#1e293b;
+}
+
+section{
+    padding:20px;
+}
+
+details{
+    background-color:#1e293b;
+    margin-bottom:15px;
+    padding:15px;
+    border-radius:10px;
+}
+
+summary{
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.subject{
+    margin-top:10px;
+    padding:10px;
+    background-color:#334155;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
+.subject h4{
+    margin:5px 0;
+}
+
+.ai-links a{
+    display:inline-block;
+    margin:5px 5px 0 0;
+    padding:6px 12px;
+    background-color:#3b82f6;
+    color:white;
+    text-decoration:none;
+    border-radius:15px;
+    font-size:14px;
+}
+
+.ai-links a:hover{
+    background-color:#2563eb;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background-color:#1e293b;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>"Yo solo se que no se nada"🤔</h1>
+</header>
+
+<section>
+
+<!-- ================= ESO ================= -->
+<details open>
+<summary>🎓 ESO</summary>
+
+<div class="subject">
+<h4>📐 Matemáticas</h4>
+<div class="ai-links">
+<a href="https://www.wolframalpha.com" target="_blank">Wolfram Alpha</a>
+<a href="https://photomath.com" target="_blank">Photomath</a>
+<a href="https://www.geogebra.org" target="_blank">GeoGebra</a>
+<a href="https://www.symbolab.com" target="_blank">Symbolab</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>📝 Lengua Castellana</h4>
+<div class="ai-links">
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+<a href="https://grammarly.com" target="_blank">Grammarly</a>
+<a href="https://www.deepl.com" target="_blank">DeepL</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>🇬🇧 Inglés</h4>
+<div class="ai-links">
+<a href="https://www.deepl.com" target="_blank">DeepL</a>
+<a href="https://grammarly.com" target="_blank">Grammarly</a>
+<a href="https://duolingo.com" target="_blank">Duolingo</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>🧪 Física y Química</h4>
+<div class="ai-links">
+<a href="https://www.wolframalpha.com" target="_blank">Wolfram Alpha</a>
+<a href="https://phet.colorado.edu" target="_blank">PhET Simulations</a>
+<a href="https://socratic.org" target="_blank">Socratic</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>🌍 Geografía e Historia</h4>
+<div class="ai-links">
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+<a href="https://earth.google.com" target="_blank">Google Earth</a>
+<a href="https://canva.com" target="_blank">Canva</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>⚙️ Tecnología</h4>
+<div class="ai-links">
+<a href="https://www.tinkercad.com" target="_blank">Tinkercad</a>
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+<a href="https://scratch.mit.edu" target="_blank">Scratch</a>
+</div>
+</div>
+
+</details>
+
+<!-- ================= BACHILLERATO ================= -->
+<details>
+<summary>🎓 Bachillerato</summary>
+
+<div class="subject">
+<h4>📐 Matemáticas I y II</h4>
+<div class="ai-links">
+<a href="https://www.wolframalpha.com" target="_blank">Wolfram Alpha</a>
+<a href="https://www.geogebra.org" target="_blank">GeoGebra</a>
+<a href="https://www.symbolab.com" target="_blank">Symbolab</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>⚡ Física</h4>
+<div class="ai-links">
+<a href="https://phet.colorado.edu" target="_blank">PhET</a>
+<a href="https://www.wolframalpha.com" target="_blank">Wolfram Alpha</a>
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>🧪 Química</h4>
+<div class="ai-links">
+<a href="https://www.wolframalpha.com" target="_blank">Wolfram Alpha</a>
+<a href="https://molview.org" target="_blank">MolView</a>
+<a href="https://socratic.org" target="_blank">Socratic</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>📊 Economía</h4>
+<div class="ai-links">
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+<a href="https://canva.com" target="_blank">Canva</a>
+<a href="https://office.com" target="_blank">Excel</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>📖 Historia de España</h4>
+<div class="ai-links">
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+<a href="https://canva.com" target="_blank">Canva</a>
+</div>
+</div>
+
+</details>
+
+<!-- ================= FP ================= -->
+<details>
+<summary>💻 FP Grado Medio - SMR</summary>
+
+<div class="subject">
+<h4>🖥️ Montaje y Mantenimiento</h4>
+<div class="ai-links">
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+<a href="https://store.steampowered.com/app/621060/PC_Building_Simulator/" target="_blank">PC Building Simulator</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>💿 Sistemas Operativos</h4>
+<div class="ai-links">
+<a href="https://www.virtualbox.org" target="_blank">VirtualBox</a>
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>🌐 Redes Locales</h4>
+<div class="ai-links">
+<a href="https://www.netacad.com/courses/packet-tracer" target="_blank">Cisco Packet Tracer</a>
+<a href="https://www.wireshark.org" target="_blank">Wireshark</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>🌍 Aplicaciones Web</h4>
+<div class="ai-links">
+<a href="https://code.visualstudio.com" target="_blank">Visual Studio Code</a>
+<a href="https://github.com/features/copilot" target="_blank">GitHub Copilot</a>
+<a href="https://replit.com" target="_blank">Replit</a>
+</div>
+</div>
+
+<div class="subject">
+<h4>🔐 Seguridad Informática Básica</h4>
+<div class="ai-links">
+<a href="https://www.wireshark.org" target="_blank">Wireshark</a>
+<a href="https://www.kali.org" target="_blank">Kali Linux</a>
+<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+</div>
+</div>
+
+</details>
+
+</section>
+
+</body>
+</html>
+
+
+<footer>
+⚠️ Las IAs son herramientas de apoyo. No sustituyen el estudio ni el esfuerzo personal.
+</footer>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const cards = document.querySelectorAll(".card");
+
+searchInput.addEventListener("keyup", function() {
+    const value = this.value.toLowerCase();
+    cards.forEach(card => {
+        const name = card.getAttribute("data-name");
+        card.style.display = name.includes(value) ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+</html>
